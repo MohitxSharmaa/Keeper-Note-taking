@@ -1,0 +1,42 @@
+/* Aggressive fix for fullscreen text cutting issue */
+.modern-note-editor.fullscreen {
+  padding-right: 64px !important;
+  max-width: calc(100vw - 64px) !important;
+}
+
+.modern-note-editor.fullscreen .content-section {
+  width: calc(100% - 64px) !important;
+  max-width: calc(100vw - 128px) !important;
+  padding-right: 64px !important;
+  margin-right: 32px !important;
+  overflow-x: hidden !important;
+}
+
+.modern-note-editor.fullscreen .modern-note-content {
+  width: calc(100% - 64px) !important;
+  max-width: calc(100vw - 192px) !important;
+  padding-right: 48px !important;
+  margin-right: 16px !important;
+  overflow-x: hidden !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+  white-space: pre-wrap !important;
+}
+
+.modern-note-editor.fullscreen .rich-text-editor {
+  width: calc(100% - 64px) !important;
+  max-width: calc(100vw - 192px) !important;
+  overflow-x: hidden !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+  white-space: pre-wrap !important;
+}
+
+/* Force all child elements to respect width */
+.modern-note-editor.fullscreen * {
+  max-width: calc(100vw - 256px) !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+  white-space: pre-wrap !important;
+  overflow-x: hidden !important;
+} 

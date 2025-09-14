@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="15" fill="url(#grad1)" stroke="#1e40af" stroke-width="1"/>
+  
+  <!-- Notebook/Note icon -->
+  <rect x="8" y="6" width="16" height="20" rx="2" fill="white" opacity="0.95"/>
+  
+  <!-- Notebook binding -->
+  <rect x="12" y="6" width="2" height="20" fill="#e5e7eb"/>
+  
+  <!-- Lines representing text -->
+  <rect x="10" y="10" width="12" height="1.5" rx="0.75" fill="#6b7280"/>
+  <rect x="10" y="13" width="10" height="1.5" rx="0.75" fill="#6b7280"/>
+  <rect x="10" y="16" width="11" height="1.5" rx="0.75" fill="#6b7280"/>
+  <rect x="10" y="19" width="8" height="1.5" rx="0.75" fill="#6b7280"/>
+  
+  <!-- Pencil icon -->
+  <path d="M22 8 L26 12 L24 14 L20 10 Z" fill="#f59e0b"/>
+  <rect x="20" y="10" width="4" height="4" transform="rotate(45 22 12)" fill="#d97706"/>
+</svg> 
